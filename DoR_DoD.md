@@ -16,3 +16,10 @@ us-1 As a student I want to serch for book so that I can find book easily.
   2) Search by author functility work
   3) matching result are display
   4) no creatical bug is remain
+     
+defination for Ready (DoR)
+
+us-1: student login and book search requtrements are defined.
+us-2: Borrow and returun rules are finalized.
+us-3: Librarian login and book issue/return requirements are defined.
+us-4: Book sear
